@@ -5,7 +5,12 @@
   padding: 2rem 1.5rem;
   box-sizing: border-box;
 }
-
+body{
+  background-image: url('Pharmacology Flashcards.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
 .app {
   display: flex;
   flex-direction: column;
@@ -21,13 +26,13 @@
   font-size: 1.9rem;
   font-weight: 700;
   margin: 0 0 0.5rem;
-  color: #f1f5f9;
+  color: #1861ab;
   letter-spacing: -0.02em;
 }
 
 .app-description {
   font-size: 0.95rem;
-  color: #94a3b8;
+  color: #1660a6;
   margin: 0 0 0.5rem;
   line-height: 1.5;
 }
