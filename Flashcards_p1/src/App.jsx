@@ -44,7 +44,11 @@ function App() {
         <Flashcard
           question={currentCard.question}
           answer={currentCard.answer}
+          questionImage={currentCard.questionImage}
+          answerImage={currentCard.answerImage}
           category={currentCard.category}
+          subject={currentCard.subject}
+          difficulty={currentCard.difficulty}
           isFlipped={isFlipped}
           onFlip={handleFlip}
         />
