@@ -11,6 +11,7 @@ export const cardSet = {
       category: "Antihypertensives",
       difficulty: "Easy",
       subject: "Pharmacology",
+      questionImage: "/images/antihypertensives.svg",
     },
     {
       question: "What drug class is metformin?",
@@ -18,6 +19,7 @@ export const cardSet = {
       category: "Diabetes",
       difficulty: "Easy",
       subject: "Pharmacology",
+      questionImage: "/images/diabetes.svg",
     },
     {
       question: "How do beta-blockers affect the heart?",
@@ -53,6 +55,7 @@ export const cardSet = {
       category: "Antibiotics",
       difficulty: "Easy",
       subject: "Pharmacology",
+      questionImage: "/images/antibiotics.svg",
     },
     {
       question: "What do statins do?",
@@ -60,6 +63,7 @@ export const cardSet = {
       category: "Lipid-lowering",
       difficulty: "Medium",
       subject: "Pharmacology",
+      questionImage: "/images/lipid.svg",
     },
     {
       question: "How do SSRIs work?",
@@ -74,6 +78,7 @@ export const cardSet = {
       category: "Emergency",
       difficulty: "Easy",
       subject: "Pharmacology",
+      questionImage: "/images/emergency.svg",
     },
     // Example cards with images (questionImage or answerImage). These use remote URLs
     {

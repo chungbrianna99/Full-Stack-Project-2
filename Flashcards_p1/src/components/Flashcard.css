@@ -4,7 +4,8 @@
   position: relative;
   z-index: 1;
   cursor: pointer;
-  min-height: 220px;
+  /* increase minimum to accommodate image + text so layout pushes the button down */
+  min-height: 340px;
   width: 100%;
   max-width: 520px;
   margin: 0; /* remove auto centering so card can align left */
@@ -94,7 +95,8 @@
 }
 .flashcard-media img {
   max-width: 100%;
-  max-height: 240px;
+  /* restrict image height so it won't push content outside the card's visible area */
+  max-height: 160px;
   object-fit: contain;
   border-radius: 12px;
   box-shadow: 0 8px 24px rgba(0,0,0,0.25);
