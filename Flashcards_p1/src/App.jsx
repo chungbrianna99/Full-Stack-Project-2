@@ -52,6 +52,12 @@ function App() {
           Next card
         </button>
       </main>
+
+      <footer className="app-footer">
+        <p>
+          Created by Brianna Chung Z23744895
+        </p>
+      </footer>
     </div>
   );
 }
