@@ -1,11 +1,14 @@
 /* Card flip: front/back with 3D transform */
 .flashcard {
   perspective: 1200px;
+  position: relative;
+  z-index: 1;
   cursor: pointer;
   min-height: 220px;
   width: 100%;
   max-width: 520px;
-  margin: 0 auto;
+  margin: 0; /* remove auto centering so card can align left */
+  align-self: flex-start;
 }
 
 .flashcard-inner {
