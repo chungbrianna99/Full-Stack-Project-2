@@ -1,0 +1,107 @@
+/* Card flip: front/back with 3D transform */
+.flashcard {
+  perspective: 1200px;
+  cursor: pointer;
+  min-height: 220px;
+  width: 100%;
+  max-width: 520px;
+  margin: 0 auto;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  min-height: 220px;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+}
+
+.flashcard-inner--flipped {
+  transform: rotateY(180deg);
+}
+
+.flashcard-face {
+  position: absolute;
+  width: 100%;
+  min-height: 220px;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  border-radius: 16px;
+  padding: 2rem 2.25rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  box-shadow:
+    0 10px 40px rgba(0, 0, 0, 0.3),
+    0 0 0 1px rgba(255, 255, 255, 0.06),
+    inset 0 1px 0 rgba(255, 255, 255, 0.05);
+  transition: box-shadow 0.2s ease;
+}
+
+.flashcard:hover .flashcard-face {
+  box-shadow:
+    0 14px 50px rgba(0, 0, 0, 0.35),
+    0 0 0 1px rgba(255, 255, 255, 0.08),
+    inset 0 1px 0 rgba(255, 255, 255, 0.08);
+}
+
+.flashcard-face--front {
+  background: linear-gradient(145deg, #2d3748 0%, #1a202c 100%);
+  color: #e2e8f0;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.flashcard-face--back {
+  background: linear-gradient(145deg, #234e52 0%, #285e61 100%);
+  color: #e6fffa;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  transform: rotateY(180deg);
+}
+
+.flashcard-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  opacity: 0.8;
+  margin-bottom: 0.75rem;
+}
+
+.flashcard-text {
+  margin: 0;
+  font-size: 1.15rem;
+  line-height: 1.55;
+  font-weight: 500;
+  max-width: 100%;
+}
+
+/* Stretch: different colors by category */
+.flashcard--antihypertensives .flashcard-face--front {
+  background: linear-gradient(145deg, #2c5282 0%, #2a4365 100%);
+}
+.flashcard--diabetes .flashcard-face--front {
+  background: linear-gradient(145deg, #744210 0%, #553c0a 100%);
+}
+.flashcard--anticoagulants .flashcard-face--front {
+  background: linear-gradient(145deg, #742a2a 0%, #553333 100%);
+}
+.flashcard--analgesics .flashcard-face--front {
+  background: linear-gradient(145deg, #553c9a 0%, #44337a 100%);
+}
+.flashcard--gi .flashcard-face--front {
+  background: linear-gradient(145deg, #276749 0%, #22543d 100%);
+}
+.flashcard--antibiotics .flashcard-face--front {
+  background: linear-gradient(145deg, #2d3748 0%, #1a202c 100%);
+}
+.flashcard--lipid-lowering .flashcard-face--front {
+  background: linear-gradient(145deg, #805ad5 0%, #6b46c1 100%);
+}
+.flashcard--psychiatric .flashcard-face--front {
+  background: linear-gradient(145deg, #b7791f 0%, #975a16 100%);
+}
+.flashcard--emergency .flashcard-face--front {
+  background: linear-gradient(145deg, #c53030 0%, #9b2c2c 100%);
+}
