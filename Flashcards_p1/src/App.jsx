@@ -49,7 +49,7 @@ function App() {
           onFlip={handleFlip}
         />
         <button type="button" className="app-next" onClick={handleNext}>
-          Next card
+          Next Card
         </button>
       </main>
 
